@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=6686;
+		nextID=6726;
 	};
 	class MarkerIDProvider
 	{
@@ -20,14 +20,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=979;
+		nextID=1010;
 	};
 	class Camera
 	{
-		pos[]={2019.1537,50.088516,2184.092};
-		dir[]={-0.18144388,-0.44696242,0.87600279};
-		up[]={-0.090654664,0.8945412,0.43768162};
-		aside[]={0.97925895,-3.0793308e-07,0.20283094};
+		pos[]={4118.8682,79.504166,3267.8342};
+		dir[]={-0.87087929,-0.49004599,0.037931919};
+		up[]={-0.48958424,0.87169427,0.021324456};
+		aside[]={0.043515235,9.1026777e-08,0.99905902};
 	};
 };
 binarizationWanted=0;
@@ -125,13 +125,19 @@ addons[]=
 	"WW2_Assets_c_Weapons_InfantryWeapons_c",
 	"CUP_CAStructures_E_Misc_Misc_Interier",
 	"A3_Vegetation_F_Enoch_expEden",
-	"A3_Rocks_F_Blunt"
+	"A3_Rocks_F_Blunt",
+	"CUP_CAHouseBlock_C",
+	"CUP_CAHouseBlock_A",
+	"CUP_CAHouseBlock_B",
+	"WW2_Objects_c_Misc_I44_Objects_Map_c",
+	"WW2_Objects_c_Structures_IF_Buildings2_c",
+	"WW2_Objects_c_Structures_IF_Buildings2Winter_c"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=84;
+		items=90;
 		class Item0
 		{
 			className="A3_Structures_F_EPA";
@@ -617,6 +623,36 @@ class AddonsMetaData
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
+		class Item84
+		{
+			className="CUP_CAHouseBlock_C";
+			name="CUP_CAHouseBlock_C";
+		};
+		class Item85
+		{
+			className="CUP_CAHouseBlock_A";
+			name="CUP_CAHouseBlock_A";
+		};
+		class Item86
+		{
+			className="CUP_CAHouseBlock_B";
+			name="CUP_CAHouseBlock_B";
+		};
+		class Item87
+		{
+			className="WW2_Objects_c_Misc_I44_Objects_Map_c";
+			name="WW2_Objects_c_Misc_I44_Objects_Map_c";
+		};
+		class Item88
+		{
+			className="WW2_Objects_c_Structures_IF_Buildings2_c";
+			name="WW2_Objects_c_Structures_IF_Buildings2_c";
+		};
+		class Item89
+		{
+			className="WW2_Objects_c_Structures_IF_Buildings2Winter_c";
+			name="WW2_Objects_c_Structures_IF_Buildings2Winter_c";
+		};
 	};
 };
 dlcs[]=
@@ -721,7 +757,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=417;
+		items=425;
 		class Item0
 		{
 			dataType="Layer";
@@ -849,6 +885,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="WhiteHead_06";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -860,7 +909,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -870,19 +919,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="WhiteHead_06";
 												};
 											};
 										};
@@ -1453,6 +1489,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Ivan";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -1464,7 +1513,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -1474,19 +1523,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Ivan";
 												};
 											};
 										};
@@ -2008,6 +2044,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Pettka";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -2019,7 +2068,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -2029,19 +2078,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Pettka";
 												};
 											};
 										};
@@ -2394,6 +2430,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Ivan";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -2405,7 +2454,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -2415,19 +2464,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Ivan";
 												};
 											};
 										};
@@ -41917,32 +41953,59 @@ class Mission
 				{
 					dataType="Layer";
 					name="Поля у реки";
+					id=6663;
+					atlOffset=-0.55636024;
+				};
+			};
+			id=6662;
+			atlOffset=-0.55636024;
+		};
+		class Item403
+		{
+			dataType="Layer";
+			name="Точки-укрепления_2";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Layer";
+					name="Корпела";
 					class Entities
 					{
-						items=8;
+						items=17;
 						class Item0
 						{
-							dataType="Object";
+							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={2027.2949,16.525702,2252.8462};
-								angles[]={0,1.387714,0};
+								position[]={3929.2351,14.663246,3257.3015};
+								angles[]={0,2.2967217,0};
 							};
-							side="Empty";
-							flags=5;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=6664;
-							type="land_NORTH_S_TrenchT";
-							atlOffset=0.23506355;
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6688;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-3.6239624e-05;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
-									property="ObjectCollision";
-									expression="[_this, 	(			[false,true] select (if 		(_value in [true,false]) 	then 	{parseNumber _value} else {_value # 0}		 ) ) 	] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
 									class Value
 									{
 										class data
@@ -41952,32 +42015,41 @@ class Mission
 										};
 									};
 								};
-								nAttributes=1;
+								nAttributes=2;
 							};
 						};
 						class Item1
 						{
-							dataType="Object";
+							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={2003.8624,16.683023,2265.7444};
-								angles[]={0,0.23302615,0};
+								position[]={4012.0237,14.217094,3254.7139};
+								angles[]={0,2.2967217,0};
 							};
-							side="Empty";
-							flags=5;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=6665;
-							type="land_NORTH_S_TrenchT";
-							atlOffset=-0.092769623;
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6689;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=5.7220459e-06;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
-									property="ObjectCollision";
-									expression="[_this, 	(			[false,true] select (if 		(_value in [true,false]) 	then 	{parseNumber _value} else {_value # 0}		 ) ) 	] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
 									class Value
 									{
 										class data
@@ -41987,32 +42059,41 @@ class Mission
 										};
 									};
 								};
-								nAttributes=1;
+								nAttributes=2;
 							};
 						};
 						class Item2
 						{
-							dataType="Object";
+							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={1992.6711,16.795874,2267.4719};
-								angles[]={0,0.087542318,0};
+								position[]={3952.2603,13.405154,3269.772};
+								angles[]={0,2.2967217,0};
 							};
-							side="Empty";
-							flags=5;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=6666;
-							type="land_NORTH_S_TrenchT";
-							atlOffset=-0.10859108;
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6690;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-6.6757202e-06;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
-									property="ObjectCollision";
-									expression="[_this, 	(			[false,true] select (if 		(_value in [true,false]) 	then 	{parseNumber _value} else {_value # 0}		 ) ) 	] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
 									class Value
 									{
 										class data
@@ -42022,32 +42103,41 @@ class Mission
 										};
 									};
 								};
-								nAttributes=1;
+								nAttributes=2;
 							};
 						};
 						class Item3
 						{
-							dataType="Object";
+							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={2008.7627,16.488832,2244.1565};
-								angles[]={0,4.246654,0};
+								position[]={4006.3362,15.223859,3222.2703};
+								angles[]={0,2.2967217,0};
 							};
-							side="Empty";
-							flags=5;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=6667;
-							type="land_NORTH_S_TrenchT";
-							atlOffset=-0.0074062347;
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6691;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-0.00011825562;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
-									property="ObjectCollision";
-									expression="[_this, 	(			[false,true] select (if 		(_value in [true,false]) 	then 	{parseNumber _value} else {_value # 0}		 ) ) 	] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
 									class Value
 									{
 										class data
@@ -42057,32 +42147,41 @@ class Mission
 										};
 									};
 								};
-								nAttributes=1;
+								nAttributes=2;
 							};
 						};
 						class Item4
 						{
-							dataType="Object";
+							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={1979.9586,16.831924,2253.3562};
-								angles[]={0,5.5481396,0};
+								position[]={3981.8496,12.839375,3255.585};
+								angles[]={0,2.2967217,0};
 							};
-							side="Empty";
+							areaSize[]={22,0,22};
 							flags=1;
-							class Attributes
-							{
-								disableSimulation=1;
-							};
-							id=6668;
-							type="land_NORTH_S_TrenchT";
-							atlOffset=0.25387764;
+							id=6692;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-6.3896179e-05;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
-									property="ObjectCollision";
-									expression="[_this, 	(			[false,true] select (if 		(_value in [true,false]) 	then 	{parseNumber _value} else {_value # 0}		 ) ) 	] remoteExecCall ['setPhysicsCollisionFlag', 0, _this];";
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
 									class Value
 									{
 										class data
@@ -42092,7 +42191,7 @@ class Mission
 										};
 									};
 								};
-								nAttributes=1;
+								nAttributes=2;
 							};
 						};
 						class Item5
@@ -42100,14 +42199,14 @@ class Mission
 							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={2020.824,16.393654,2251.8916};
-								angles[]={0,1.1221853,0};
+								position[]={3912.8044,12.973982,3291.6462};
+								angles[]={0,2.2967217,0};
 							};
 							areaSize[]={22,0,22};
 							flags=1;
-							id=6669;
+							id=6693;
 							type="ModuleHideTerrainObjects_F";
-							atlOffset=-0.22008896;
+							atlOffset=-5.7220459e-06;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -42144,14 +42243,14 @@ class Mission
 							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={1988.2803,16.39691,2242.8984};
-								angles[]={0,1.1221853,0};
+								position[]={3914.5344,18.382698,3330.4395};
+								angles[]={0,2.2967217,0};
 							};
 							areaSize[]={22,0,22};
 							flags=1;
-							id=6670;
+							id=6694;
 							type="ModuleHideTerrainObjects_F";
-							atlOffset=-0.15070724;
+							atlOffset=4.7524195;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -42188,14 +42287,410 @@ class Mission
 							dataType="Logic";
 							class PositionInfo
 							{
-								position[]={1998.5507,16.426596,2283.199};
-								angles[]={0,1.1221853,0};
+								position[]={3943.8613,13.90885,3308.1736};
+								angles[]={0,2.2967217,0};
 							};
 							areaSize[]={22,0,22};
 							flags=1;
-							id=6671;
+							id=6695;
 							type="ModuleHideTerrainObjects_F";
-							atlOffset=-0.30259132;
+							atlOffset=-3.1471252e-05;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item8
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3994.4792,12.329035,3274.3179};
+								angles[]={0.026945114,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6696;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-2.2444181;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item9
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3944.4814,13.877088,3301.0371};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6697;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-7.0571899e-05;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item10
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3960.7024,15.236683,3337.3726};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6698;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-6.6757202e-06;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item11
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3957.0862,16.12159,3228.2268};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6699;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=0.015956879;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item12
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3991.6218,16.826862,3334.988};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6700;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=1.9073486e-06;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item13
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3994.708,13.910456,3297.7605};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6701;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=-2.8610229e-05;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item14
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3978.345,19.582434,3316.665};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6702;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=3.0535641;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item15
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3977.8799,16.43535,3291.4497};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6703;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=2.2888184e-05;
+							class CustomAttributes
+							{
+								class Attribute0
+								{
+									property="#filter";
+									expression="_this setVariable [""#filter"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="SCALAR";
+											value=15;
+										};
+									};
+								};
+								class Attribute1
+								{
+									property="#hideLocally";
+									expression="_this setVariable [""#hideLocally"",_value]";
+									class Value
+									{
+										class data
+										{
+											singleType="BOOL";
+											value=1;
+										};
+									};
+								};
+								nAttributes=2;
+							};
+						};
+						class Item16
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={4026.3057,16.730396,3284.907};
+								angles[]={0,2.2967217,0};
+							};
+							areaSize[]={22,0,22};
+							flags=1;
+							id=6704;
+							type="ModuleHideTerrainObjects_F";
+							atlOffset=1.9073486e-05;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -42228,250 +42723,364 @@ class Mission
 							};
 						};
 					};
-					id=6663;
-					atlOffset=-0.55636024;
+					id=6687;
+					atlOffset=3.814374;
 				};
 			};
-			id=6662;
-			atlOffset=-0.55636024;
-		};
-		class Item403
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={2017.0983,16.971973,2263.1521};
-				angles[]={0,3.4041548,0};
-			};
-			side="Empty";
-			flags=1;
-			class Attributes
-			{
-			};
-			id=6672;
-			type="land_NORTH_S_TrenchLong";
-			atlOffset=0.30063248;
+			id=6686;
+			atlOffset=3.814374;
 		};
 		class Item404
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2026.5183,16.710997,2259.2354};
-				angles[]={0,0.34001535,0};
+				position[]={3924.0256,20.194946,3255.7065};
+				angles[]={0,1.3270899,0};
 			};
 			side="Empty";
-			flags=5;
+			flags=1;
 			class Attributes
 			{
 			};
-			id=6673;
-			type="land_NORTH_S_TrenchCorner60";
-			atlOffset=0.22714424;
+			id=6705;
+			type="Land_HouseBlock_C3_ruins";
+			atlOffset=0.69645405;
 		};
 		class Item405
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1986.9231,17.053989,2259.8086};
-				angles[]={0,2.5901802,0};
+				position[]={3928.2012,16.632118,3229.7146};
+				angles[]={0,4.4491458,0};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6674;
-			type="land_NORTH_S_TrenchShort";
-			atlOffset=0.021852493;
+			id=6706;
+			type="Land_HouseBlock_C1_ruins";
+			atlOffset=-0.031430244;
 		};
 		class Item406
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1990.8268,16.996525,2262.4209};
-				angles[]={0,1.6042186,0};
+				position[]={3917.261,16.089859,3280.2483};
+				angles[]={0,1.3372993,0};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6675;
-			type="land_NORTH_S_TrenchCorner60";
-			atlOffset=-0.099441528;
+			id=6707;
+			type="Land_HouseBlock_A3_ruins";
+			atlOffset=0.088591576;
 		};
 		class Item407
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1975.3765,16.662334,2242.9978};
-				angles[]={0,4.4618216,0};
+				position[]={3933.594,15.813601,3208.9443};
+				angles[]={6.283185,4.4976683,0.11350659};
 			};
 			side="Empty";
-			flags=1;
+			flags=5;
 			class Attributes
 			{
 			};
-			id=6676;
-			type="land_NORTH_S_TrenchShort";
-			atlOffset=0.40648079;
+			id=6708;
+			type="Land_HouseBlock_B2_ruins";
+			atlOffset=-0.0027475357;
 		};
 		class Item408
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1974.9261,16.931591,2249.3425};
-				angles[]={0,4.4377227,0};
+				position[]={3952.5125,15.46406,3342.9038};
+				angles[]={0,6.2495399,0};
 			};
 			side="Empty";
-			flags=1;
+			flags=5;
 			class Attributes
 			{
 			};
-			id=6677;
-			type="land_NORTH_S_TrenchCorner60";
-			atlOffset=0.40834236;
+			id=6709;
+			type="Land_I44_Beach_Ruins_03";
+			atlOffset=0.020464897;
 		};
 		class Item409
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2018.056,16.873245,2248.8877};
-				angles[]={0,2.6301768,0};
+				position[]={3953.9592,15.756412,3323.3882};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6678;
-			type="land_NORTH_S_TrenchLong";
-			atlOffset=0.24277878;
+			id=6710;
+			type="Land_WW2_Corner_House_1_Ruins";
+			atlOffset=0.077923775;
 		};
 		class Item410
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2029.49,16.581238,2244.5105};
-				angles[]={0,4.5690374,0};
+				position[]={3955.1074,12.467567,3265.9458};
+				angles[]={0,4.6577721,0};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6679;
-			type="land_NORTH_S_TrenchEnd";
-			atlOffset=0.091585159;
+			id=6711;
+			type="Land_WW2_Dlc1_House_1floor_Pol_Ruins";
+			atlOffset=-0.4978714;
 		};
 		class Item411
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2004.3533,17.004002,2256.1309};
-				angles[]={0,4.5266228,0};
+				position[]={3956.3379,15.624188,3227.4878};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6680;
-			type="land_NORTH_S_TrenchLong";
-			atlOffset=0.12407875;
+			id=6712;
+			type="Land_WW2_Kirpich_1floor_Ruins";
+			atlOffset=-0.24540329;
 		};
 		class Item412
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1984.4825,17.100298,2268.8586};
-				angles[]={0,0.09397985,0};
+				position[]={3957.4497,18.41235,3207.3025};
+				angles[]={0,4.6484351,0};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6681;
-			type="land_NORTH_S_TrenchEnd";
-			atlOffset=-0.036645889;
+			id=6713;
+			type="Land_WW2_Apteka_Ruins_w";
+			atlOffset=0.1877327;
 		};
 		class Item413
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1976.9896,16.58572,2236.5454};
-				angles[]={0,4.497005,0};
+				position[]={3982.8164,16.198368,3317.2585};
+				angles[]={0,4.756104,0};
 			};
 			side="Empty";
-			flags=1;
+			flags=5;
 			class Attributes
 			{
 			};
-			id=6682;
-			type="land_NORTH_S_TrenchEnd";
-			atlOffset=0.55600452;
+			id=6714;
+			type="Land_WW2_House_2e_1_Ruins_w";
+			atlOffset=-0.72931957;
 		};
 		class Item414
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1986.4808,17.045031,2245.3096};
-				angles[]={0,0.87603384,0};
+				position[]={3983.7461,15.499027,3298.3499};
 			};
 			side="Empty";
-			flags=1;
+			flags=5;
 			class Attributes
 			{
 			};
-			id=6683;
-			type="land_NORTH_S_TrenchLong";
-			atlOffset=0.45685005;
+			id=6715;
+			type="Land_WW2_Dlc1_House_1floor_Pol_Ruins_w";
+			atlOffset=-0.061182022;
 		};
 		class Item415
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1993.9684,16.658516,2237.4514};
-				angles[]={0,0.68364906,0};
+				position[]={3983.1729,19.123344,3283.5139};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6684;
-			type="land_NORTH_S_TrenchShort";
-			atlOffset=0.21221352;
+			id=6716;
+			type="Land_WW2_Apteka_Damaged_w";
+			atlOffset=-1.0445013;
 		};
 		class Item416
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2004.0731,18.369972,2220.6423};
-				angles[]={0,3.0653191,0};
+				position[]={3981.9666,16.710669,3262.6355};
+				angles[]={0,4.71631,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=6717;
+			type="Land_WW2_Dlc1_House_2e_Arc1_Destroyed_w";
+			atlOffset=0.87187099;
+		};
+		class Item417
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3980.7185,14.218327,3238.0554};
+				angles[]={6.2699881,4.7170181,6.1090548e-05};
 			};
 			side="Empty";
 			flags=5;
 			class Attributes
 			{
 			};
-			id=6685;
-			type="land_north_lato01";
-			atlOffset=-0.058462143;
+			id=6718;
+			type="Land_WW2_House_2e_Arc2_Destroyed_w";
+			atlOffset=-0.33992863;
+		};
+		class Item418
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3975.4976,18.358112,3213.1121};
+				angles[]={0,1.5474793,0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=6719;
+			type="Land_WW2_Corner_House_2e_5_Damaged_w";
+			atlOffset=-0.60508442;
+		};
+		class Item419
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3950.7424,17.051598,3280.6089};
+				angles[]={6.1916747,6.1356869,0.093044721};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=6720;
+			type="Land_WW2_City_House_2e_Lone_2_Damaged_w";
+			atlOffset=-0.53888512;
+		};
+		class Item420
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3915.7334,19.436716,3308.7979};
+				angles[]={6.2615647,0,0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=6721;
+			type="Land_WW2_Central_3e_1_Damaged_w";
+			atlOffset=-0.60719395;
+		};
+		class Item421
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3913.7981,13.089203,3332.925};
+				angles[]={0,4.6777363,0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=6722;
+			type="Land_I44_Buildings_Houseblock_B1_Ruins_P3dm";
+			atlOffset=-0.27985668;
+		};
+		class Item422
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3983.9819,21.646603,3338.7932};
+				angles[]={0,0,0.026041236};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=6723;
+			type="Land_WW2_Dlc1_Apteka_Destroyed_w";
+			atlOffset=1.8122597;
+		};
+		class Item423
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3947.8672,15.498805,3304.3054};
+				angles[]={0,1.5687556,0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=6724;
+			type="Land_WW2_Corner_House_2e_5_Destroyed_w";
+			atlOffset=-0.6512785;
+		};
+		class Item424
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={3954.8486,16.079275,3248.9636};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=6725;
+			type="Land_WW2_City_House_2e_Lone_3_Destroyed_w";
+			atlOffset=3.1629515;
 		};
 	};
 	class Connections
