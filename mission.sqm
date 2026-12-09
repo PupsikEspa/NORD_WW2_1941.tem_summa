@@ -20,14 +20,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=1277;
+		nextID=1317;
 	};
 	class Camera
 	{
-		pos[]={566.26508,357.63477,5704.2397};
-		dir[]={-0.52373356,-0.7321524,0.43550801};
-		up[]={-0.56295335,0.68113452,0.46812105};
-		aside[]={0.63937658,1.4677062e-07,0.76890081};
+		pos[]={354.00644,13.62586,5971.0693};
+		dir[]={-0.098779559,-0.3380495,0.9359712};
+		up[]={-0.035484079,0.94110978,0.33622536};
+		aside[]={0.99451572,3.4489494e-07,0.10495887};
 	};
 };
 binarizationWanted=0;
@@ -657,7 +657,7 @@ class ScenarioData
 };
 class CustomAttributes
 {
-	class Category0
+	class Category1
 	{
 		name="Multiplayer";
 		class Attribute0
@@ -864,6 +864,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="WhiteHead_06";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -875,7 +888,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -885,19 +898,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="WhiteHead_06";
 												};
 											};
 										};
@@ -1415,7 +1415,7 @@ class Mission
 										{
 											class uniform
 											{
-												typeName="ff_m36_feldbluse_roll";
+												typeName="ff_m43_feldbluse_roll_boots";
 												isBackpack=0;
 											};
 											goggles="G_NORTH_FIN_Glasses";
@@ -1468,6 +1468,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Ivan";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -1479,7 +1492,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -1489,19 +1502,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Ivan";
 												};
 											};
 										};
@@ -1970,7 +1970,7 @@ class Mission
 										{
 											class uniform
 											{
-												typeName="ff_m36_feldbluse_roll";
+												typeName="ff_m43_feldbluse_roll_boots";
 												isBackpack=0;
 											};
 											goggles="G_LIB_Watch1";
@@ -2023,6 +2023,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Pettka";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -2034,7 +2047,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -2044,19 +2057,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Pettka";
 												};
 											};
 										};
@@ -2409,6 +2409,19 @@ class Mission
 										};
 										class Attribute3
 										{
+											property="face";
+											expression="_this setface _value;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Ivan";
+												};
+											};
+										};
+										class Attribute4
+										{
 											property="ENH_removeFromRemainsCollector";
 											expression="if (!is3DEN && _value) then {removeFromRemainsCollector [_this]}";
 											class Value
@@ -2420,7 +2433,7 @@ class Mission
 												};
 											};
 										};
-										class Attribute4
+										class Attribute5
 										{
 											property="ENH_doStop";
 											expression="if (!is3DEN && _value) then {doStop _this}";
@@ -2430,19 +2443,6 @@ class Mission
 												{
 													singleType="BOOL";
 													value=1;
-												};
-											};
-										};
-										class Attribute5
-										{
-											property="face";
-											expression="_this setface _value;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="Ivan";
 												};
 											};
 										};
@@ -40177,20 +40177,21 @@ class Mission
 			dataType="Layer";
 			name="Ящик_ЗАКРЕП_Вер";
 			id=6739;
-			atlOffset=9.5367432e-07;
+			atlOffset=-6.27;
 		};
 		class Item416
 		{
 			dataType="Layer";
 			name="Ящик_НАСТУП_Вер";
 			id=6741;
-			atlOffset=1.4305115e-05;
+			atlOffset=-6.27;
 		};
 		class Item417
 		{
 			dataType="Layer";
 			name="Ящтк_ТЯЖ_ВОР_ВерV2";
 			id=6744;
+			atlOffset=-6.27;
 		};
 		class Item418
 		{
